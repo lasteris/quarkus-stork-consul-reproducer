@@ -1,0 +1,7 @@
+services:
+  consul:
+    image: docker.io/hashicorp/consul:1.21
+    command: agent -dev -client=0.0.0.0 -log-level=debug
+    ports:
+      - "8500:8500"
+
